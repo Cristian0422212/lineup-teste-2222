@@ -1,0 +1,5 @@
+{
+  "name": "Line-up CS Portos",
+  "description": "A visual shipping operation line-up tool to manage ship schedules, berths, and operational times. Includes AI-powered schedule parsing.",
+  "requestFramePermissions": []
+}
